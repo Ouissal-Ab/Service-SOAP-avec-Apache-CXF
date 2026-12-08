@@ -44,6 +44,3 @@ La requête ne contient aucun UsernameToken. Le serveur la refuse aussi avec une
 
 ![Sans token](Screenshots/Image6.png)
 
-## Conclusion
-
-Ce TP m'a permis de créer, publier et tester un service web SOAP avec Apache CXF, puis de le protéger avec WS-Security. En
